@@ -11,6 +11,6 @@
    <TextField fx:id="text1" />
    <TextField fx:id="text2" />
 
-    <Label fx:id="welcomeText" />
+    <Label fx:id="fallo" />
     <Button onAction="#abrirVentana" text="Entrar" />
 </VBox>
