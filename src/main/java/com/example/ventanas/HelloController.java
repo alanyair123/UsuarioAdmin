@@ -26,22 +26,3 @@ public class HelloController {
         String usuario = text1.getText();
         String password = text2.getText();
 
-        if (usuario.equals("admin") && password.equals("admin123")) {
-            try {
-                FXMLLoader loader = new FXMLLoader(getClass().getResource("SegundaVista.fxml"));
-                Parent root = loader.load();
-
-                Stage stage = new Stage();
-                stage.setTitle("Segunda ventana");
-                stage.setScene(new Scene(root));
-                stage.show();
-
-            } catch (IOException e) {
-                e.printStackTrace();
-                fallo.setText("te has equivocado");
-            }
-        } else {
-
-        }
-    }
-}
